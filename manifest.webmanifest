@@ -1,0 +1,17 @@
+{
+  "name": "MRJE – Mouvement de Réveil des Jeunes Évangélistes",
+  "short_name": "MRJE",
+  "description": "Pause Bible, prière, Jésus guérit toujours, programme et mémorial du MRJE (Parakou, Kaboli).",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#2e1645",
+  "theme_color": "#4f2770",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
